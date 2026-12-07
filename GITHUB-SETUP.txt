@@ -1,0 +1,11 @@
+RAIDEN STATUS — GITHUB SETUP
+
+1. Extract the ZIP on your computer.
+2. Create a private repository on GitHub. Keeping it private protects your source code; never upload database passwords or .env files.
+3. In the repository, select Add file > Upload files. Upload the extracted contents, including the app, components, lib and public folders, and commit them. The package.json file should be at the top level of the repository. Include .gitignore if your computer shows hidden files.
+4. Connect the GitHub repository to Vercel and deploy the Next.js web app. The Vercel project must have its Neon integration and DATABASE_URL available in the deployment environment. Do not put that value in GitHub files.
+5. Run the included worker.cjs on a separate, always-on Node.js 24 server with the same database connection, outbound network access, and a process supervisor. For ICMP monitors the server also needs ping installed and appropriate permissions. See the Monitoring worker section of README.md for details.
+
+GitHub stores the code; GitHub Pages cannot run this Next.js API or the continuously running worker. Uploading these files alone does not start monitoring. The archive intentionally excludes local database files and environment secrets.
+
+The original database was migrated to Neon. If the old SQLite application received changes after migration, reconcile those changes before switching over.

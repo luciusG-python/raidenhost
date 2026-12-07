@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090909">
+  <meta name="description" content="Live service health, uptime, and incident history for Raiden.">
+  <title>Raiden Status Page</title>
+  <link rel="icon" type="image/png" href="/raiden-logo.png?v=1">
+  <link rel="apple-touch-icon" href="/raiden-logo.png?v=1">
+  <link rel="stylesheet" href="/status.css">
+  <script defer src="/status.js"></script>
+</head>
+<body>
+  <header class="topbar"><div class="topbar-inner"><a class="brand" href="/" aria-label="Raiden Status Page home"><img src="/raiden-logo.png" alt=""><span>RAIDEN <span class="brand-divider">/</span> <span class="brand-muted">STATUS</span></span></a><nav id="nav" aria-label="Account navigation"><button class="nav-button" id="login-button">Admin login <span aria-hidden="true">↗</span></button></nav></div></header>
+  <main class="container">
+    <div class="eyebrow"><span class="eyebrow-line"></span> SYSTEM STATUS <span class="eyebrow-separator">/</span> LIVE OVERVIEW</div>
+    <div class="intro"><div><h1>Service status<span class="period">.</span></h1><p>Real-time information on the health of our services.</p></div><div class="live-tag"><span class="dot unknown" aria-hidden="true"></span> STATUS OVERVIEW</div></div>
+    <div id="app"><div class="loading">Loading service status…</div></div>
+  </main>
+  <footer class="footer container"><div class="footer-left"><img src="/raiden-logo.png" alt=""><span>© <span id="year"></span> Raiden. All rights reserved.</span></div><span>POWERED BY RAIDEN <span class="footer-mark">✳</span></span></footer>
+  <dialog id="dialog"><div class="dialog-header"><div><span class="dialog-kicker">RAIDEN STATUS</span><h2 id="dialog-title"></h2></div><button class="close-button" id="dialog-close" aria-label="Close dialog">×</button></div><div id="dialog-content"></div></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
